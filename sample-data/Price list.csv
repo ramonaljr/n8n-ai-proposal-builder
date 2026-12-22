@@ -1,0 +1,22 @@
+Code,Item,Group,Unit,Price,Good to know
+DES-01,Garden design and plan,Design,project,950,Always include once
+SIT-01,Clear and level the ground,Ground work,sq ft,3,Only the area we build or plant on
+SIT-02,Remove old paving or concrete,Ground work,sq ft,4,
+SIT-03,Take away waste,Ground work,load,380,1 load covers up to 200 sq ft of old paving
+PAT-01,Concrete paver patio,Patio and paths,sq ft,22,Good value
+PAT-02,Natural stone patio,Patio and paths,sq ft,38,"Use instead of PAT-01, never both"
+PAT-03,Gravel area,Patio and paths,sq ft,9,
+PTH-01,Stepping stone path,Patio and paths,ft,28,
+WAL-01,"Low garden wall, up to 2 ft high",Walls and fences,ft,95,
+FEN-01,"Wood fence, 6 ft high",Walls and fences,ft,48,
+LAW-01,New lawn,Lawn and plants,sq ft,3.5,
+PLA-01,Planting bed with soil and mulch,Lawn and plants,sq ft,14,Plants are extra
+PLA-02,Low-care shrub,Lawn and plants,each,45,About 1 for every 10 sq ft of bed
+PLA-03,"Tree, 6 to 8 ft tall",Lawn and plants,each,320,
+RAI-01,Raised wood planter,Lawn and plants,each,290,
+PER-01,"Wood pergola, 10 x 12 ft",Extras,each,4200,
+LIG-01,"Garden lights, set of 6",Extras,set,680,Needs outdoor power nearby
+WAT-01,Drip watering for one area,Extras,area,540,
+FIR-01,Stone fire pit,Extras,each,1850,Wood burning
+BEN-01,Built-in bench,Extras,ft,130,
+CAR-01,Garden care visit,Aftercare,visit,160,
